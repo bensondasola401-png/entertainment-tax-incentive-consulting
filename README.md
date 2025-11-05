@@ -1,1 +1,1 @@
-# Entertainment Tax Incentive Consulting
+Film/TV tax credit platform that manages the full workflow from qualification through credit monetization. Consultants prepare applications with qualified spend calculations, support productions through tax authority audits, and facilitate credit sales to buyers.
